@@ -1,28 +1,32 @@
 สวัสดี 👋 ผมชื่อ เตชิต (Techit)
 
+Techit Senarach | เตชิต เสนาราช | อายุ 22 ปี
 
 <p align="center">
   <img src="images/profile.jpg" width="250" alt="Techit Senarach">
 </p>
-Techit Senarach
-เตชิต เสนาราช 
-อายุ 22 ปี
-
 
 👤 เกี่ยวกับผม
 
 	•	ชื่อ: Techit Senarach (เตชิต เสนาราช)
 	•	อายุ: 22 ปี
+	•	สถานะ: นักศึกษา Computer Science 🎓
 
 🛠️ ทักษะ
 
-	• Coding – ถนัดด้านการเขียนโค้ด
-	•	 AI-Assisted Development – ใช้ AI ช่วยพัฒนาระบบให้เร็วและมีประสิทธิภาพ
-	•	 ระบบ POS ร้านค้า – พัฒนาระบบขายหน้าร้าน
+	•	💻 Coding – ถนัดด้านการเขียนโค้ด
+	•	🤖 AI-Assisted Development – ใช้ AI ช่วยพัฒนาระบบให้เร็วและมีประสิทธิภาพ
+	•	🛒 ระบบ POS ร้านค้า – พัฒนาระบบขายหน้าร้าน
+	•	🏥 ระบบ POS คลินิก – พัฒนาระบบจัดการสำหรับคลินิก
+
+🚀 สิ่งที่ผมสนใจ
+
+	•	พัฒนาระบบ POS สำหรับร้านค้าและคลินิก
+	•	ใช้ AI เป็นเครื่องมือเสริมในการพัฒนาซอฟต์แวร์
 
 📫 ติดต่อ
 
-	•	Email: techtsenarach@gmail.com
-	•	GitHub: techitsenarach-ship-it
+	•	Email: (ใส่อีเมล)
+	•	GitHub: (ใส่ username)
 
 ⭐ ขอบคุณที่แวะมาดูโปรไฟล์ครับ
