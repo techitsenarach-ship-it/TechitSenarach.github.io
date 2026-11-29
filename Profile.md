@@ -1,5 +1,7 @@
 # สวัสดีครับ ผมเตชิต เสนาราช (Techit Senarach) 👋
 
+![Techit Senarach](./techit.jpg)
+
 ผมอายุ 22 ปี กำลังเรียนอยู่ชั้นปีที่ 4  
 สาขา Computer Science ที่ Kasetsart University 🎓
 
